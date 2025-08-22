@@ -1,0 +1,254 @@
+/* =========================
+   GLOBAL HACKER THEME
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Fira Code", monospace;
+}
+
+body {
+  background-color: #0d1117;
+  color: #d1f7ff;
+  transition: background 0.3s, color 0.3s;
+  overflow-x: hidden;
+}
+
+body.dark {
+  background: #121212;
+  color: #eee;
+}
+
+#matrix-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: black;
+}
+
+/* =========================
+   NAVBAR (Glassy Hacker Style)
+========================= */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+
+  background: rgba(13, 17, 23, 0.6);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 234, 255, 0.4);
+  box-shadow: 0 0 15px rgba(0, 234, 255, 0.2);
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00ff88;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+/* Theme toggle button */
+/* #theme-toggle {
+  background: transparent;
+  border: transparent;
+  border-radius: 50%;
+  padding: 0.5rem 0.7rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #00ff88;
+  transition: transform 0.2s, box-shadow 0.3s, background 0.3s;
+}
+
+#theme-toggle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #00ff88, 0 0 20px #00eaff;
+} */
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  padding: 13rem 2rem 4rem 2rem;
+  text-align: center;
+  color: #00eaff;
+}
+
+.hero img.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+
+}
+
+.hero span {
+  color: white;
+}
+
+.hero  img {
+  height: 2rem;
+}
+
+#social {
+  display: flex;
+  justify-content:space-around;
+  align-items: center;
+  width: 100%; 
+  padding-left: 15rem;
+  padding-right: 15rem;
+}
+        
+#social img {
+  height: 3rem; 
+  margin: .5rem; 
+}
+
+/* =========================
+   SECTION STYLES
+========================= */
+section {
+  margin: 6rem 0;
+  padding: 5rem 14rem;
+  text-align: center;
+}
+
+section h2 {
+  color: #00eaff;
+  margin-bottom: 1.2rem;
+  font-size: 2rem;
+  /* text-shadow: 0 0 12px #00eaff, 0 0 24px #00ff88; */
+}
+
+p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.card h3{
+  color: white;
+  font-size: 1.4rem;
+}
+
+.card a{
+  color: white;
+  text-decoration: underline;
+}
+/* =========================
+   GRID & CARDS (Glowing Hacker Style)
+========================= */
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.grid li{
+  list-style: none;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05); /* light transparent */
+  backdrop-filter: blur(5px);           /* glass/fog effect */
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  padding: 1.5rem;
+  color: #eee;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5); /* floating effect */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 255, 100, 0.5); /* green glow */
+  border: 1px solid rgba(0, 255, 100, 0.3);
+}
+
+
+/* =========================
+   RESUME BUTTON
+========================= */
+#resume .btn {
+  margin-top: 1rem;
+  display: inline-block;
+  background: transparent;
+  border: 1px solid #00eaff;
+  color: #00eaff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#resume .btn:hover {
+  background: #00ff88;
+  color: #000;
+  box-shadow: 0 0 15px #00ff88;
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input, textarea {
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #00eaff;
+  border-radius: 8px;
+  color: #d1f7ff;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #00ff88;
+  box-shadow: 0 0 10px #00ff88;
+}
+
+button.btn {
+  background: #00eaff;
+  color: black;
+  font-weight: bold;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.btn:hover {
+  background: #00ff88;
+  box-shadow: 0 0 15px #00ff88;
+}
+
+/* =========================
+   FOOTER
+========================= */
